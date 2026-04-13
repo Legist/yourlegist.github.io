@@ -1,160 +1,250 @@
-
 <!DOCTYPE html>
 <html lang="uk">
 <head>
-    <meta charset="UTF-8">
-    <title>Your Legist Terminal</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <style>
-        html, body {
-            margin: 0;
-            padding: 20px;
-            background-color: #000;
-            color: #0f0;
-            font-family: 'Courier New', Courier, monospace;
-            height: 100%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-        #terminal {
-            border: 4px solid #0f0;
-            padding: 30px;
-            box-shadow: 0 0 15px #0f0;
-            max-width: 700px;
-            text-align: center;
-            width: 100%;
-        }
-        button {
-            background-color: #000;
-            border: 1px solid #0f0;
-            color: #0f0;
-            padding: 10px 20px;
-            font-family: 'Courier New', Courier, monospace;
-            margin: 10px;
-            cursor: pointer;
-        }
-        button:hover {
-            background-color: #0f0;
-            color: #000;
-        }
-        .hidden {
-            display: none;
-        }
-        .lang-switch {
-            position: absolute;
-            top: 10px;
-            left: 10px;
-        }
-        .lang-switch button {
-            background-color: black;
-            color: #0f0;
-            border: 1px solid #0f0;
-            margin-right: 5px;
-            padding: 4px 8px;
-            cursor: pointer;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <title>Your Legist</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO: Primary (UA) -->
+  <meta name="description" content="Юридичний бренд для креаторів, стартапів і фрілансерів. Договори, авторське право, торгові марки, GDPR. Юридично — просто і сильно.">
+  <meta name="keywords" content="юрист, legal, договір, авторське право, торгова марка, GDPR, стартап, фрілансер, креатор, Your Legist">
+  <meta name="author" content="Your Legist">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://yourlegist.com/">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yourlegist.com/">
+  <meta property="og:site_name" content="Your Legist">
+  <meta property="og:title" content="Your Legist — юридичний захист для діджиталу">
+  <meta property="og:description" content="Юридичний бренд для креаторів, стартапів і фрілансерів. Договори, авторське право, торгові марки, GDPR. Юридично — просто і сильно.">
+  <meta property="og:image" content="https://yourlegist.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:locale:alternate" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@your_legist">
+  <meta name="twitter:title" content="Your Legist — юридичний захист для діджиталу">
+  <meta name="twitter:description" content="Юридичний бренд для креаторів, стартапів і фрілансерів. Договори, авторське право, торгові марки, GDPR. Юридично — просто і сильно.">
+  <meta name="twitter:image" content="https://yourlegist.com/og-image.png">
+
+  <!-- Alternate language titles for JS lang switch (used by script) -->
+  <meta name="title-ua" content="Your Legist — юридичний захист для діджиталу">
+  <meta name="title-en" content="Your Legist — Legal Protection for Digital Business">
+  <meta name="desc-ua" content="Юридичний бренд для креаторів, стартапів і фрілансерів. Договори, авторське право, торгові марки, GDPR. Юридично — просто і сильно.">
+  <meta name="desc-en" content="Legal brand for creators, startups and freelancers. Contracts, copyright, trademarks, GDPR. Law made simple and powerful.">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --g:#0f0; --g2:rgba(0,255,0,0.5); --b:#000; --font:'Courier New',Courier,monospace; --tr:all 0.17s ease; }
+    html,body { height:100%; background:var(--b); color:var(--g); font-family:var(--font); cursor:none; }
+    body::before { content:''; position:fixed; inset:0; pointer-events:none; z-index:1; background:repeating-linear-gradient(to bottom,transparent 0,transparent 3px,rgba(0,255,0,0.011) 3px,rgba(0,255,0,0.011) 4px); }
+    #page-overlay { position:fixed; inset:0; background:var(--b); z-index:9999; pointer-events:none; opacity:1; transition:opacity 0.28s; }
+    #cursor { position:fixed; width:9px; height:9px; background:var(--g); border-radius:50%; pointer-events:none; z-index:9998; transform:translate(-50%,-50%); box-shadow:0 0 8px var(--g),0 0 18px rgba(0,255,0,0.28); }
+    #cursor-ring { position:fixed; width:26px; height:26px; border:1px solid var(--g2); border-radius:50%; pointer-events:none; z-index:9997; transform:translate(-50%,-50%); opacity:0.5; transition:width .15s,height .15s,opacity .2s; }
+
+    .lang-switch { position:fixed; top:16px; left:16px; display:flex; gap:8px; z-index:200; }
+    .lang-switch button { background:none; border:1px solid var(--g2); color:var(--g); padding:5px 11px; font-family:var(--font); font-size:12px; cursor:pointer; transition:var(--tr); min-height:32px; letter-spacing:1px; pointer-events:auto; }
+    .lang-switch button:hover,.lang-switch button.active { background:var(--g); color:var(--b); border-color:var(--g); }
+
+    .page { min-height:100vh; display:flex; align-items:center; justify-content:center; padding:60px 20px 24px; position:relative; z-index:2; }
+
+    /* ── COMPACT TERM BOX ── */
+    .term-box { border:4px solid var(--g); padding:26px 32px 22px; box-shadow:0 0 24px rgba(0,255,0,0.2),inset 0 0 50px rgba(0,255,0,0.015); max-width:480px; width:100%; text-align:center; animation:up 0.35s ease both; transition:max-width .3s ease; }
+    @keyframes up { from{opacity:0;transform:translateY(12px)} to{opacity:1;transform:none} }
+
+    #greeting-text { font-size:19px; font-weight:bold; letter-spacing:2px; margin-bottom:20px; min-height:26px; }
+    .cursor-blink { display:inline-block; width:2px; height:1em; background:var(--g); vertical-align:text-bottom; animation:blink .85s step-end infinite; margin-left:1px; }
+    @keyframes blink { 50%{opacity:0} }
+
+    #question { transition:opacity 0.35s; }
+    #question p { font-size:14px; margin-bottom:18px; line-height:1.6; opacity:0.88; }
+    .btn-row { display:flex; justify-content:center; gap:12px; flex-wrap:wrap; }
+    .index-btn { background:var(--b); border:1px solid var(--g); color:var(--g); padding:10px 30px; font-family:var(--font); font-size:13px; cursor:pointer; transition:var(--tr); min-height:42px; letter-spacing:1px; pointer-events:auto; }
+    .index-btn:hover { background:var(--g); color:var(--b); box-shadow:0 0 10px rgba(0,255,0,0.3); }
+
+    #response { line-height:1.8; white-space:pre-wrap; font-size:13px; text-align:center; }
+    .woops { font-size:17px; font-weight:bold; margin-bottom:14px; letter-spacing:2px; display:block; text-align:center; }
+    .no-body { font-size:13px; opacity:0.82; line-height:1.8; display:block; text-align:center; }
+    /* response state */
+    .term-box.show-response #greeting-text { display:none !important; }
+    .term-box.show-response { max-width:420px; padding:32px 28px; }
+
+
+
+    @media (max-width:520px) { .term-box{padding:20px 16px 18px;} #greeting-text{font-size:15px;} .index-btn{padding:10px 20px;} .lang-switch{top:10px;left:10px;} }
+  
+    /* UI IMPROVEMENTS */
+    .neon-box { background:rgba(0,255,0,0.012); }
+    .output { text-shadow:0 0 6px rgba(0,255,0,0.25); }
+    .nav-buttons a { letter-spacing:0.3px; }
+    .nav-buttons a:not(.nav-vsrata) { background:rgba(0,255,0,0.02); }
+    .nav-buttons a:not(.nav-vsrata):hover { box-shadow:0 0 8px rgba(0,255,0,0.22); }
+
+  </style>
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
 </head>
 <body>
-    <div class="lang-switch">
-        <button onclick="switchLang('ua')">UA</button>
-        <button onclick="switchLang('en')">EN</button>
+<div id="page-overlay"></div>
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+<div class="lang-switch">
+  <button data-l="ua" onclick="setLang('ua')">UA</button>
+  <button data-l="en" onclick="setLang('en')">EN</button>
+</div>
+<div class="page">
+  <div class="term-box">
+    <div id="greeting-text"><span id="typed"></span><span class="cursor-blink"></span></div>
+    <div id="question" style="opacity:0;pointer-events:none;">
+      <p id="q-text"></p>
+      <div class="btn-row">
+        <button class="index-btn" id="btn-yes">Так</button>
+        <button class="index-btn" id="btn-no">Ні</button>
+      </div>
     </div>
-    <div id="terminal">
-        <div id="output"></div>
-        <div id="question" class="hidden">
-            <p id="questionText">Ви тут, щоб бути юридично захищеними?</p>
-            <button onclick="yes()">Так</button>
-            <button onclick="no()">Ні</button>
-        </div>
-        <div id="response" class="hidden"></div>
+    <div id="response" style="display:none;opacity:0;transition:opacity .4s;">
+      <span class="woops" id="woops-text"></span>
+      <p id="no-line1" style="font-size:13px;opacity:0.82;margin-bottom:12px;"></p>
+      <p id="no-line2" style="font-size:12px;opacity:0.6;border-top:1px solid rgba(0,255,0,0.15);padding-top:10px;margin-top:2px;"></p>
     </div>
 
-    <script>
-        const output = document.getElementById('output');
-        const question = document.getElementById('question');
-        const response = document.getElementById('response');
-        const questionText = document.getElementById('questionText');
-        let lang = "ua";
+  </div>
+</div>
 
-        const greetings = {
-            ua: "Hello, Діджиталізовані!",
-            en: "Hello, Digitalized!"
-        };
+<script>
+  // ── CURSOR
+  const cur=document.getElementById('cursor'),ring=document.getElementById('cursor-ring');
+  let mx=0,my=0,rx=0,ry=0;
+  document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;});
+  (function a(){cur.style.left=mx+'px';cur.style.top=my+'px';rx+=(mx-rx)*0.15;ry+=(my-ry)*0.15;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(a);})();
+  document.addEventListener('mouseover',e=>{if(e.target.matches('a,button')){ring.style.width='40px';ring.style.height='40px';ring.style.opacity='0.85';}});
+  document.addEventListener('mouseout',e=>{if(e.target.matches('a,button')){ring.style.width='26px';ring.style.height='26px';ring.style.opacity='0.5';}});
 
-        const prompts = {
-            ua: "Ви тут, щоб бути юридично захищеними?",
-            en: "Are you here to be legally protected?"
-        };
+  // ── FADE IN
+  const ov=document.getElementById('page-overlay');
+  requestAnimationFrame(()=>requestAnimationFrame(()=>ov.style.opacity='0'));
 
-        const buttons = {
-            ua: ["Так", "Ні"],
-            en: ["Yes", "No"]
-        };
+  // ── STRINGS
+  const S={
+    ua:{
+      greeting:'Hello, Діджиталізовані!',
+      question:'Ви тут, щоб бути юридично захищеними?',
+      yes:'Так', no:'Ні',
+      woops:'Ууупс...',
+      noText:'Цей шлях — не ваш. І це теж вибір.\n\nАле пам\'ятайте: незахищений бізнес — легка ціль.',
+      termResp:['> команду не розпізнано. але ти намагався.',"> помилка: юрист не знайдений. спробуйте yourlegist.com",'> доступ заборонено. потрібен договір.',"> loading ваших прав... 100% — вони у вас є.",'> system: all rights reserved by law.']
+    },
+    en:{
+      greeting:'Hello, Digitalized!',
+      question:'Are you here to be legally protected?',
+      yes:'Yes', no:'No',
+      woops:'Wooops...',
+      noText:'This path isn\'t yours — and that\'s a choice too.\n\nBut remember: an unprotected business is an easy target.',
+      termResp:['> command not recognized. but good try.',"> error: lawyer not found. try yourlegist.com",'> access denied. contract required.',"> loading your rights... 100% — you have them.",'> system: all rights reserved by law.']
+    }
+  };
 
-        const noResponse = {
-            ua: "<br>Цей шлях — не ваш. І це теж вибір.<br><br>Але пам’ятайте: незахищений бізнес — легка ціль.",
-            en: "<br>This path isn’t yours — and that’s a choice too.<br><br>But remember: an unprotected business is an easy target."
-        };
+  let lang=localStorage.getItem('yl_lang')||'ua';
+  let tt=null;
 
-        let i = 0;
-        let greeting = greetings[lang];
+  function applyLang(l){
+    document.querySelectorAll('.lang-switch button').forEach(b=>b.classList.toggle('active',b.getAttribute('data-l')===l));
+    document.getElementById('q-text').textContent=S[l].question;
+    document.getElementById('btn-yes').textContent=S[l].yes;
+    document.getElementById('btn-no').textContent=S[l].no;
+    document.getElementById('woops-text').textContent=S[l].woops;
+    const lines=S[l].noText.split('\n\n');
+    document.getElementById('no-line1').textContent=lines[0]||'';
+    document.getElementById('no-line2').textContent=lines[1]||'';
+  }
 
-        function typeLine() {
-            if (i < greeting.length) {
-                output.textContent += greeting.charAt(i);
-                i++;
-                setTimeout(typeLine, 75);
-            } else {
-                setTimeout(() => {
-                    showQuestion();
-                }, 500);
-            }
-        }
+  function startType(){
+    if(tt)clearTimeout(tt);
+    const el=document.getElementById('typed');
+    el.textContent='';
+    const txt=S[lang].greeting;
+    let i=0;
+    // reset UI
+    const q=document.getElementById('question');
+    const r=document.getElementById('response');
+    const box=document.querySelector('.term-box');
+    box.classList.remove('show-response');
+    q.style.opacity='0'; q.style.pointerEvents='none'; q.style.display='';
+    r.style.display='none'; r.style.opacity='0';
+    function tick(){
+      if(i<txt.length){ el.textContent+=txt[i++]; tt=setTimeout(tick,58); }
+      else {
+        setTimeout(()=>{
+          q.style.opacity='1';
+          q.style.pointerEvents='auto'; // ← THE FIX: explicit auto, not 'all'
+        }, 350);
+      }
+    }
+    tick();
+  }
 
-        function typeLineWoops() {
-            if (lang === "ua") {
-                output.textContent = "Ууупс...";
-            } else {
-                output.textContent = "Wooops...";
-            }
-        }
+  function setLang(l){ lang=l; localStorage.setItem('yl_lang',l); applyLang(l); startType(); }
 
-        function showQuestion() {
-            questionText.innerHTML = prompts[lang];
-            question.children[1].innerText = buttons[lang][0];
-            question.children[2].innerText = buttons[lang][1];
-            question.classList.remove('hidden');
-        }
+  // ── BUTTON EVENTS (addEventListener — no inline onclick conflicts)
+  document.getElementById('btn-yes').addEventListener('click',()=>{
+    ov.style.opacity='1';
+    setTimeout(()=>location.href='about_terminal_final.html',255);
+  });
+  document.getElementById('btn-no').addEventListener('click',()=>{
+    const q=document.getElementById('question');
+    const r=document.getElementById('response');
+    const box=document.querySelector('.term-box');
+    q.style.opacity='0'; q.style.pointerEvents='none';
+    setTimeout(()=>{
+      q.style.display='none';
+      r.style.display='block';
+      box.classList.add('show-response');
+      setTimeout(()=>r.style.opacity='1',20);
+    },280);
+  });
 
-        function yes() {
-            window.location.href = 'about_terminal_final.html';
-        }
-
-        function no() {
-            question.classList.add('hidden');
-            response.classList.remove('hidden');
-            output.textContent = "";
-            typeLineWoops();
-            setTimeout(() => {
-                response.innerHTML = noResponse[lang];
-            }, 1000);
-        }
-
-        function switchLang(selectedLang) {
-            lang = selectedLang;
-            output.textContent = "";
-            i = 0;
-            question.classList.add('hidden');
-            response.classList.add('hidden');
-            greeting = greetings[lang];
-            typeLine();
-        }
-
-        window.onload = () => {
-            typeLine();
-        }
-    </script>
+  // ── INIT
+  applyLang(lang);
+  startType();
+</script>
+  <script>
+    // Dynamic meta update on lang switch
+    (function(){
+      const _om=document.querySelector;
+      function updateMeta(l){
+        const tEl=document.querySelector('meta[name="title-'+l+'"]');
+        const dEl=document.querySelector('meta[name="desc-'+l+'"]');
+        if(!tEl||!dEl)return;
+        document.title=tEl.content;
+        const desc=document.querySelector('meta[name="description"]');
+        if(desc)desc.setAttribute('content',dEl.content);
+        const ogT=document.querySelector('meta[property="og:title"]');
+        if(ogT)ogT.setAttribute('content',tEl.content);
+        const ogD=document.querySelector('meta[property="og:description"]');
+        if(ogD)ogD.setAttribute('content',dEl.content);
+        const twT=document.querySelector('meta[name="twitter:title"]');
+        if(twT)twT.setAttribute('content',tEl.content);
+        const twD=document.querySelector('meta[name="twitter:description"]');
+        if(twD)twD.setAttribute('content',dEl.content);
+      }
+      // Patch setLang globally
+      const _origSetLang=window.setLang;
+      window.setLang=function(l){
+        if(_origSetLang)_origSetLang(l);
+        updateMeta(l);
+      };
+      // Apply on load
+      const storedLang=localStorage.getItem('yl_lang')||'ua';
+      updateMeta(storedLang);
+    })();
+  </script>
 </body>
 </html>
