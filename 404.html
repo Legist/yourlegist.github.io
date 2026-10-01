@@ -1,140 +1,21 @@
 <!DOCTYPE html>
-<html lang="uk">
-<head>
-  <meta charset="UTF-8">
-  <title>Сторінку не знайдено — Your Legist</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- SEO: Primary (UA) -->
-  <meta name="description" content="Сторінку не знайдено. Поверніться на головну сторінку Your Legist.">
-  <meta name="keywords" content="юрист, legal, договір, авторське право, торгова марка, GDPR, стартап, фрілансер, креатор, Your Legist">
-  <meta name="author" content="Your Legist">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://yourlegist.com/">
+<html lang="uk"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="noindex" name="robots"/><title>404 | Your Legist</title><style>body{background:#000;color:#0f0;font:16px 'Courier New',monospace;display:grid;place-items:center;min-height:100vh;margin:0}.b{border:3px solid #0f0;padding:28px;box-shadow:0 0 18px #00ff0040}a{color:#0f0}</style>
 
-  <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://yourlegist.com/">
-  <meta property="og:site_name" content="Your Legist">
-  <meta property="og:title" content="Сторінку не знайдено — Your Legist">
-  <meta property="og:description" content="Сторінку не знайдено. Поверніться на головну сторінку Your Legist.">
-  <meta property="og:image" content="https://yourlegist.com/og-image.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:locale" content="uk_UA">
-  <meta property="og:locale:alternate" content="en_US">
 
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:site" content="@your_legist">
-  <meta name="twitter:title" content="Сторінку не знайдено — Your Legist">
-  <meta name="twitter:description" content="Сторінку не знайдено. Поверніться на головну сторінку Your Legist.">
-  <meta name="twitter:image" content="https://yourlegist.com/og-image.png">
 
-  <!-- Alternate language titles for JS lang switch (used by script) -->
-  <meta name="title-ua" content="Сторінку не знайдено — Your Legist">
-  <meta name="title-en" content="Page Not Found — Your Legist">
-  <meta name="desc-ua" content="Сторінку не знайдено. Поверніться на головну сторінку Your Legist.">
-  <meta name="desc-en" content="Page not found. Return to the Your Legist homepage.">
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    :root { --g:#0f0; --g2:rgba(0,255,0,0.5); --b:#000; --font:'Courier New',Courier,monospace; --tr:all 0.17s ease; }
-    html,body { height:100%; background:var(--b); color:var(--g); font-family:var(--font); cursor:none; }
-    body::before { content:''; position:fixed; inset:0; pointer-events:none; z-index:1; background:repeating-linear-gradient(to bottom,transparent 0,transparent 3px,rgba(0,255,0,0.01) 3px,rgba(0,255,0,0.01) 4px); }
-    #page-overlay { position:fixed; inset:0; background:var(--b); z-index:9999; pointer-events:none; opacity:1; transition:opacity 0.28s; }
-    #cursor { position:fixed; width:9px; height:9px; background:var(--g); border-radius:50%; pointer-events:none; z-index:9998; transform:translate(-50%,-50%); box-shadow:0 0 8px var(--g),0 0 18px rgba(0,255,0,0.25); }
-    #cursor-ring { position:fixed; width:26px; height:26px; border:1px solid var(--g2); border-radius:50%; pointer-events:none; z-index:9997; transform:translate(-50%,-50%); opacity:0.5; transition:width .15s,height .15s,opacity .2s; }
-    .lang-switch { position:absolute; top:14px; left:16px; display:flex; gap:7px; z-index:10; }
-    .lang-switch button { background:none; border:1px solid var(--g2); color:var(--g); padding:5px 10px; font-family:var(--font); font-size:12px; cursor:pointer; transition:var(--tr); min-height:32px; letter-spacing:1px; pointer-events:auto; }
-    .lang-switch button:hover,.lang-switch button.active { background:var(--g); color:var(--b); border-color:var(--g); }
-    .page { min-height:100vh; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:20px; position:relative; z-index:2; }
-    .center-box { border:4px solid var(--g); padding:34px 40px; box-shadow:0 0 20px rgba(0,255,0,0.22); max-width:600px; width:100%; text-align:center; animation:up .32s ease both; }
-    @keyframes up { from{opacity:0;transform:translateY(9px)} to{opacity:1;transform:none} }
-    .error-code { font-size:64px; font-weight:bold; opacity:0.1; line-height:1; margin-bottom:8px; }
-    .center-box h2 { margin:0 0 10px; font-size:20px; letter-spacing:1px; }
-    .center-box p { font-size:14px; opacity:0.82; }
-    .back-link { display:inline-block; margin-top:22px; border:1px solid var(--g); padding:8px 22px; color:var(--g); text-decoration:none; font-size:13px; transition:var(--tr); cursor:none; }
-    .back-link:hover { background:var(--g); color:var(--b); }
-    @media (max-width:500px) { .center-box{padding:22px 16px;} .error-code{font-size:44px;} }
-  
-    /* UI IMPROVEMENTS */
-    .neon-box { background:rgba(0,255,0,0.012); }
-    .output { text-shadow:0 0 6px rgba(0,255,0,0.25); }
-    .nav-buttons a { letter-spacing:0.3px; }
-    .nav-buttons a:not(.nav-vsrata) { background:rgba(0,255,0,0.02); }
-    .nav-buttons a:not(.nav-vsrata):hover { box-shadow:0 0 8px rgba(0,255,0,0.22); }
-
-  </style>
-  <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-XXXXXXXXXX');
-  </script>
-</head>
-<body>
-<div id="page-overlay"></div>
-<div id="cursor"></div>
-<div id="cursor-ring"></div>
-<div class="lang-switch">
-  <button data-l="ua" onclick="setLang('ua')">UA</button>
-  <button data-l="en" onclick="setLang('en')">EN</button>
-</div>
-<div class="page">
-  <div class="center-box">
-    <div class="error-code">404</div>
-    <div data-lang="ua">
-      <h2>Сторінку не знайдено</h2>
-      <p>Ймовірно, вона перемістилась або її ніколи не існувало.</p>
-      <a href="index.html" onclick="goTo(this.href);return false;" class="back-link">← Повернутись</a>
-    </div>
-    <div data-lang="en" style="display:none;">
-      <h2>Page not found</h2>
-      <p>It might have moved or never existed.</p>
-      <a href="index.html" onclick="goTo(this.href);return false;" class="back-link">← Go back</a>
-    </div>
-  </div>
-</div>
-<script>
-  (function(){const c=document.getElementById('cursor'),r=document.getElementById('cursor-ring');let mx=0,my=0,rx=0,ry=0;document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;});(function a(){c.style.left=mx+'px';c.style.top=my+'px';rx+=(mx-rx)*0.15;ry+=(my-ry)*0.15;r.style.left=rx+'px';r.style.top=ry+'px';requestAnimationFrame(a);})();document.addEventListener('mouseover',e=>{if(e.target.matches('a,button')){r.style.width='40px';r.style.height='40px';r.style.opacity='0.85';}});document.addEventListener('mouseout',e=>{if(e.target.matches('a,button')){r.style.width='26px';r.style.height='26px';r.style.opacity='0.5';}});})();
-  const ov=document.getElementById('page-overlay');
-  requestAnimationFrame(()=>requestAnimationFrame(()=>{ov.style.opacity='0';}));
-  function goTo(url){ov.style.opacity='1';setTimeout(()=>location.href=url,255);}
-  let lang=localStorage.getItem('yl_lang')||'ua';
-  function setLang(l){lang=l;localStorage.setItem('yl_lang',l);document.querySelectorAll('[data-lang]').forEach(el=>el.style.display=el.getAttribute('data-lang')===l?'':'none');document.querySelectorAll('.lang-switch button').forEach(b=>b.classList.toggle('active',b.getAttribute('data-l')===l));}
-  setLang(lang);
+<script id="yl-terminal-vibe-js-v8">
+document.addEventListener('DOMContentLoaded',function(){
+  var nav=document.querySelector('.nav-buttons');
+  if(nav && !document.querySelector('.yl-terminal-status')){
+    var s=document.createElement('div');s.className='yl-terminal-status';
+    s.innerHTML='<span class="live">SYSTEM ONLINE</span><span>SESSION: LEGAL_OS</span><span>CHANNEL: SECURE</span><span>yourlegist:~$</span><i class="cursor" aria-hidden="true"></i>';
+    nav.insertAdjacentElement('afterend',s);
+  }
+  document.querySelectorAll('.nav-vsrata,.nav-special').forEach(function(a){
+    if((a.textContent||'').trim().toLowerCase().includes('всрата')) a.innerHTML='Всрата&nbsp;юрня';
+    if((a.dataset.en||'').toLowerCase().includes('legal')) a.dataset.en='Legal Jurnya';
+  });
+});
 </script>
-  <script>
-    // Dynamic meta update on lang switch
-    (function(){
-      const _om=document.querySelector;
-      function updateMeta(l){
-        const tEl=document.querySelector('meta[name="title-'+l+'"]');
-        const dEl=document.querySelector('meta[name="desc-'+l+'"]');
-        if(!tEl||!dEl)return;
-        document.title=tEl.content;
-        const desc=document.querySelector('meta[name="description"]');
-        if(desc)desc.setAttribute('content',dEl.content);
-        const ogT=document.querySelector('meta[property="og:title"]');
-        if(ogT)ogT.setAttribute('content',tEl.content);
-        const ogD=document.querySelector('meta[property="og:description"]');
-        if(ogD)ogD.setAttribute('content',dEl.content);
-        const twT=document.querySelector('meta[name="twitter:title"]');
-        if(twT)twT.setAttribute('content',tEl.content);
-        const twD=document.querySelector('meta[name="twitter:description"]');
-        if(twD)twD.setAttribute('content',dEl.content);
-      }
-      // Patch setLang globally
-      const _origSetLang=window.setLang;
-      window.setLang=function(l){
-        if(_origSetLang)_origSetLang(l);
-        updateMeta(l);
-      };
-      // Apply on load
-      const storedLang=localStorage.getItem('yl_lang')||'ua';
-      updateMeta(storedLang);
-    })();
-  </script>
-</body>
-</html>
+
+<link href="yl-system.css" rel="stylesheet"/></head><body><div class="b">yourlegist:~$ 404<br/><br/>PAGE_NOT_FOUND<br/><br/><a href="index.html">&gt; return_home_</a></div></body></html>

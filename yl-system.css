@@ -1,0 +1,56 @@
+/* YOUR LEGIST — INTERNAL UI SYSTEM v11 */
+:root{--yl:#00ff00;--yl-soft:rgba(0,255,0,.52);--yl-line:rgba(0,255,0,.22);--yl-faint:rgba(0,255,0,.07);--yl-bg:#000;--yl-font:'Courier New',Courier,monospace}
+html{background:#000;scroll-behavior:smooth}body{background:#000!important;color:var(--yl)!important;font-family:var(--yl-font)!important}
+body:after{content:"";position:fixed;inset:0;z-index:9990;pointer-events:none;background:repeating-linear-gradient(to bottom,transparent 0,transparent 4px,rgba(0,255,0,.012) 4px,rgba(0,255,0,.012) 5px);mix-blend-mode:screen}
+/* header */
+.topbar{height:72px!important;min-height:72px!important;padding:0 28px!important;margin:0!important;display:flex!important;align-items:center!important;justify-content:space-between!important;background:rgba(0,0,0,.96)!important;border:0!important;border-bottom:1px solid var(--yl-line)!important;position:relative!important;top:auto!important;z-index:100!important;box-shadow:none!important}
+.lang-switch,.lang{display:flex!important;gap:6px!important;align-items:center!important}.lang-switch button,.lang button{width:48px!important;height:36px!important;padding:0!important;margin:0!important;border:1px solid var(--yl-soft)!important;background:#000!important;color:var(--yl)!important;font:700 12px/1 var(--yl-font)!important;letter-spacing:1px!important;border-radius:0!important}.lang-switch button.active,.lang button.active,.lang-switch button:hover,.lang button:hover{background:var(--yl)!important;color:#000!important;border-color:var(--yl)!important}
+.brand,.topbar .brand{height:36px!important;min-width:140px!important;padding:0 14px!important;margin:0!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;border:1px solid var(--yl-soft)!important;background:#000!important;color:var(--yl)!important;text-decoration:none!important;font:700 13px/1 var(--yl-font)!important;letter-spacing:1px!important;border-radius:0!important;box-shadow:none!important}
+/* content frame */
+.neon-box,main.neon-box,.shell,main.shell{margin:18px 28px 28px!important;padding:28px 30px 42px!important;border:1px solid var(--yl-line)!important;border-top:2px solid var(--yl)!important;background:linear-gradient(180deg,rgba(0,255,0,.018),transparent 150px)!important;box-shadow:none!important;overflow:visible!important;position:relative!important}
+.neon-box:before,.shell:before{content:"> session.open / your_legist"!important;display:block!important;margin:0 0 22px!important;color:rgba(0,255,0,.42)!important;font:10px/1 var(--yl-font)!important;letter-spacing:1.5px!important}
+/* nav */
+.nav-buttons{display:flex!important;align-items:center!important;flex-wrap:wrap!important;gap:7px!important;margin:0 0 34px!important;padding:0 0 18px!important;border-bottom:1px solid var(--yl-line)!important}
+.nav-buttons:after{display:none!important}.nav-buttons a{height:40px!important;min-height:40px!important;padding:0 14px!important;margin:0!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;border:1px solid rgba(0,255,0,.36)!important;background:#000!important;color:var(--yl)!important;text-decoration:none!important;font:400 13px/1 var(--yl-font)!important;white-space:nowrap!important;word-break:keep-all!important;border-radius:0!important;box-shadow:none!important;opacity:1!important;font-style:normal!important;transition:background .15s,border-color .15s!important}.nav-buttons a:before{content:"> ";opacity:.42}.nav-buttons a:hover,.nav-buttons a.current,.nav-buttons a.active,.nav-buttons a[aria-current="page"]{background:var(--yl)!important;color:#000!important;border-color:var(--yl)!important}.nav-buttons a:hover:before,.nav-buttons a.current:before,.nav-buttons a.active:before,.nav-buttons a[aria-current="page"]:before{opacity:1}.nav-buttons .nav-vsrata,.nav-buttons .nav-special{font-weight:700!important;font-style:normal!important;white-space:nowrap!important;word-break:keep-all!important}
+/* typography */
+h1,h2,h3{font-family:var(--yl-font)!important;text-shadow:none!important}.screen-head,.hero{position:relative!important;border-bottom:1px solid var(--yl-line)!important;padding:0 0 30px!important;margin:0 0 34px!important}.screen-head:before,.hero:before{content:"[ TERMINAL / ACTIVE ]";display:block;margin-bottom:14px;color:rgba(0,255,0,.4);font:10px/1 var(--yl-font);letter-spacing:1.5px}.screen-head h1,.hero h1{font-size:clamp(36px,6vw,76px)!important;line-height:.95!important;letter-spacing:-2px!important;margin:8px 0 18px!important}.lead,.hero p{max-width:920px!important}.prompt,.eyebrow,.section-title,.catalog-title{letter-spacing:1.5px!important;text-transform:uppercase!important}
+/* terminal interaction language */
+.cta,.action,.chip,.index-btn,.submit{border-radius:0!important;box-shadow:none!important}.cta:before,.action:before{content:"> ";opacity:.5}.system-card,.case,.file,.panel,.route,.incident-menu div,.emergency-card{border-radius:0!important;box-shadow:none!important}.system-card:hover,.file:hover,.case:hover{box-shadow:inset 3px 0 0 var(--yl)!important}
+/* remove v8/v9 ornamental status UI */
+.yl-terminal-strip,.yl-system-line{display:none!important}.topbar:before,.topbar:after{display:none!important}
+/* cases: clear title/meta separation */
+.case-head,.case-row,.file-head{column-gap:22px!important}.case-title{margin-right:20px!important}.case-meta,.file-cat{padding-left:12px!important;opacity:.5!important}
+/* knowledge base */
+#kb{margin-top:20px}.toolbar{border-top:1px solid var(--yl-line)!important;border-bottom:1px solid var(--yl-line)!important;padding:14px 0!important;margin:24px 0!important}.search{background:#000!important;border:1px solid rgba(0,255,0,.4)!important;color:var(--yl)!important}.file-head{background:#000!important}.file.open{border-color:var(--yl)!important}.lesson{background:rgba(0,255,0,.018)!important}
+/* Vsrata title always one line */
+body.yl-vsrata .hero h1{white-space:nowrap!important;word-break:keep-all!important;font-size:clamp(34px,6vw,78px)!important}
+/* footer */
+.footer{background:#000!important;border-top:1px solid var(--yl-line)!important;padding:12px 28px!important}
+@media(max-width:760px){.topbar{height:62px!important;min-height:62px!important;padding:0 12px!important}.lang-switch button,.lang button{width:42px!important;height:34px!important}.brand,.topbar .brand{height:34px!important;min-width:122px!important;font-size:11px!important}.neon-box,main.neon-box,.shell,main.shell{margin:8px!important;padding:20px 14px 32px!important}.nav-buttons{flex-wrap:nowrap!important;overflow-x:auto!important;gap:6px!important;padding-bottom:14px!important;margin-bottom:26px!important;scrollbar-width:none}.nav-buttons::-webkit-scrollbar{display:none}.nav-buttons a{height:38px!important;min-height:38px!important;padding:0 11px!important;font-size:11px!important;flex:0 0 auto!important}.screen-head h1,.hero h1{font-size:clamp(32px,11vw,54px)!important;letter-spacing:-1px!important}body.yl-vsrata .hero h1{font-size:clamp(28px,10vw,48px)!important}.footer{padding:10px 12px!important}}
+
+/* v12 — one highlight language for every header control */
+.topbar .lang-switch button,
+.topbar .lang button,
+.nav-buttons a{
+  border-color:rgba(0,255,0,.42)!important;
+  background:#000!important;
+  color:#00ff00!important;
+  box-shadow:none!important;
+  text-shadow:none!important;
+  opacity:1!important;
+}
+.topbar .lang-switch button:hover,
+.topbar .lang button:hover,
+.topbar .lang-switch button.active,
+.topbar .lang button.active,
+.nav-buttons a:hover,
+.nav-buttons a.current,
+.nav-buttons a.active,
+.nav-buttons a[aria-current="page"]{
+  background:#00ff00!important;
+  color:#000!important;
+  border-color:#00ff00!important;
+  box-shadow:0 0 14px rgba(0,255,0,.20)!important;
+  text-shadow:none!important;
+  opacity:1!important;
+}
