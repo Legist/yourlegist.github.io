@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-Disallow: /success.html
 Sitemap: https://yourlegist.com/sitemap.xml
