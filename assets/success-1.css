@@ -1,0 +1,30 @@
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --g:#0f0; --g2:rgba(0,255,0,0.5); --b:#000; --font:'Courier New',Courier,monospace; --tr:all 0.17s ease; }
+    html,body { height:100%; background:var(--b); color:var(--g); font-family:var(--font); cursor:none; }
+    body::before { content:''; position:fixed; inset:0; pointer-events:none; z-index:1; background:repeating-linear-gradient(to bottom,transparent 0,transparent 3px,rgba(0,255,0,0.01) 3px,rgba(0,255,0,0.01) 4px); }
+    #page-overlay { position:fixed; inset:0; background:var(--b); z-index:9999; pointer-events:none; opacity:1; transition:opacity 0.28s; }
+    #cursor { position:fixed; width:9px; height:9px; background:var(--g); border-radius:50%; pointer-events:none; z-index:9998; transform:translate(-50%,-50%); box-shadow:0 0 8px var(--g),0 0 18px rgba(0,255,0,0.25); }
+    #cursor-ring { position:fixed; width:26px; height:26px; border:1px solid var(--g2); border-radius:50%; pointer-events:none; z-index:9997; transform:translate(-50%,-50%); opacity:0.5; transition:width .15s,height .15s,opacity .2s; }
+    .lang-switch { position:absolute; top:14px; left:16px; display:flex; gap:7px; z-index:10; }
+    .lang-switch button { background:none; border:1px solid var(--g2); color:var(--g); padding:5px 10px; font-family:var(--font); font-size:12px; cursor:pointer; transition:var(--tr); min-height:32px; letter-spacing:1px; pointer-events:auto; }
+    .lang-switch button:hover,.lang-switch button.active { background:var(--g); color:var(--b); border-color:var(--g); }
+    .page { min-height:100vh; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:20px; position:relative; z-index:2; }
+    .center-box { border:4px solid var(--g); padding:34px 40px; box-shadow:0 0 20px rgba(0,255,0,0.22); max-width:600px; width:100%; text-align:center; animation:up .32s ease both; }
+    @keyframes up { from{opacity:0;transform:translateY(9px)} to{opacity:1;transform:none} }
+    .checkmark { font-size:44px; display:block; margin-bottom:14px; animation:pop .4s ease both; }
+    @keyframes pop { from{transform:scale(0.6);opacity:0} to{transform:scale(1);opacity:1} }
+    .center-box h2 { margin:0 0 10px; font-size:20px; letter-spacing:1px; }
+    .center-box p { font-size:14px; opacity:0.82; line-height:1.6; }
+    .back-link { display:inline-block; margin-top:22px; border:1px solid var(--g); padding:8px 22px; color:var(--g); text-decoration:none; font-size:13px; transition:var(--tr); cursor:none; }
+    .back-link:hover { background:var(--g); color:var(--b); }
+    @media (max-width:500px) { .center-box{padding:22px 16px;} }
+  
+    /* UI IMPROVEMENTS */
+    .neon-box { background:rgba(0,255,0,0.012); }
+    .output { text-shadow:0 0 6px rgba(0,255,0,0.25); }
+    .nav-buttons a { letter-spacing:0.3px; }
+    .nav-buttons a:not(.nav-vsrata) { background:rgba(0,255,0,0.02); }
+    .nav-buttons a:not(.nav-vsrata):hover { box-shadow:0 0 8px rgba(0,255,0,0.22); }
+
+  
