@@ -23,7 +23,7 @@ const labels={build:['ЩО БУДУЄМО?','WHAT ARE WE BUILDING?'],solve:['Я�
  if(f.elements._gotcha.value){status.textContent="Запит не надіслано. / Request not sent.";return;}
  f.dataset.sending="1";btn.disabled=true;const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),12000);
  status.textContent="Надсилання… / Sending…";
- try{const res=await fetch(f.action,{method:"POST",body:new FormData(f),headers:{Accept:"application/json"},credentials:"omit",redirect:"error",signal:controller.signal});
+ try{const res=await fetch(f.action,{method:"POST",body:new FormData(f),headers:{Accept:"application/json"},credentials:"omit",referrerPolicy:"strict-origin-when-cross-origin",redirect:"error",signal:controller.signal});
   if(!res.ok)throw Error("request failed");f.reset();status.textContent="Звернення надіслано. / Request sent.";
  }catch{status.textContent="Надсилання не підтверджено. Спробуйте пізніше. / Sending not confirmed. Try again later."}
  finally{clearTimeout(timer);f.dataset.sending="0";btn.disabled=false;}
