@@ -1,152 +1,46 @@
-<!DOCTYPE html>
-
+<!doctype html>
 <html lang="uk">
 <head>
-<meta charset="utf-8"/>
-<title>Політика конфіденційності | Your Legist</title>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-i/tnXLFYgXLwSFqfs5INMxRTyfc/BHijyfW0RE3lYq8='; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; object-src 'none'; connect-src 'none'; form-action 'none'; frame-src 'none'; upgrade-insecure-requests"><title>Політика конфіденційності | Your Legist</title>
 <!-- SEO: Primary (UA) -->
-<meta content="Політика конфіденційності Your Legist: персональні дані, GDPR, права користувачів та правила обробки інформації." name="description"/>
-<meta content="юрист, legal, договір, авторське право, торгова марка, GDPR, стартап, фрілансер, креатор, Your Legist" name="keywords"/>
-<meta content="Your Legist" name="author"/>
-<meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/>
-<link href="https://yourlegist.com/privacy.html" rel="canonical"/>
+<meta content="Політика конфіденційності Your Legist: персональні дані, GDPR, права користувачів та правила обробки інформації." name="description">
+<meta content="Your Legist" name="author">
+<link href="https://yourlegist.com/privacy.html" rel="canonical">
 <!-- Open Graph / Facebook -->
-<meta content="website" property="og:type"/>
-<meta content="https://yourlegist.com/privacy.html" property="og:url"/>
-<meta content="Your Legist" property="og:site_name"/>
-<meta content="Політика конфіденційності | Your Legist" property="og:title"/>
-<meta content="Політика конфіденційності Your Legist: персональні дані, GDPR, права користувачів та правила обробки інформації." property="og:description"/>
-<meta content="https://yourlegist.com/og-image.png" property="og:image"/>
-<meta content="1200" property="og:image:width"/>
-<meta content="630" property="og:image:height"/>
-<meta content="uk_UA" property="og:locale"/>
-<meta content="en_US" property="og:locale:alternate"/>
+<meta content="website" property="og:type">
+<meta content="https://yourlegist.com/privacy.html" property="og:url">
+<meta content="Your Legist" property="og:site_name">
+<meta content="Політика конфіденційності | Your Legist" property="og:title">
+<meta content="Політика конфіденційності Your Legist: персональні дані, GDPR, права користувачів та правила обробки інформації." property="og:description">
+<meta content="https://yourlegist.com/og-image.png" property="og:image">
+<meta content="1200" property="og:image:width">
+<meta content="630" property="og:image:height">
+<meta content="uk_UA" property="og:locale">
+<meta content="en_US" property="og:locale:alternate">
 <!-- Twitter Card -->
-<meta content="summary_large_image" name="twitter:card"/>
-<meta content="@your_legist" name="twitter:site"/>
-<meta content="Політика конфіденційності — Your Legist" name="twitter:title"/>
-<meta content="Політика конфіденційності Your Legist: обробка персональних даних, GDPR, права користувачів та правила роботи сайту." name="twitter:description"/>
-<meta content="https://yourlegist.com/og-image.png" name="twitter:image"/>
+<meta content="summary_large_image" name="twitter:card">
+<meta content="@your_legist" name="twitter:site">
+<meta content="Політика конфіденційності — Your Legist" name="twitter:title">
+<meta content="Політика конфіденційності Your Legist: обробка персональних даних, GDPR, права користувачів та правила роботи сайту." name="twitter:description">
+<meta content="https://yourlegist.com/og-image.png" name="twitter:image">
 <!-- Alternate language titles for JS lang switch (used by script) -->
-<meta content="Політика конфіденційності — Your Legist" name="title-ua"/>
-<meta content="Privacy Policy — Your Legist" name="title-en"/>
-<meta content="Політика конфіденційності сайту Your Legist. GDPR, збір і обробка персональних даних." name="desc-ua"/>
-<meta content="Privacy Policy of Your Legist website. GDPR compliance, data collection and processing." name="desc-en"/>
-<style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    :root { --g:#0f0; --g2:rgba(0,255,0,0.5); --b:#000; --font:'Courier New',Courier,monospace; --tr:all 0.17s ease; }
-    html,body { height:100%; background:var(--b); color:var(--g); font-family:var(--font); font-size:15px; line-height:1.6; cursor:none; }
-    body::before { content:''; position:fixed; inset:0; pointer-events:none; z-index:1; background:repeating-linear-gradient(to bottom,transparent 0,transparent 3px,rgba(0,255,0,0.01) 3px,rgba(0,255,0,0.01) 4px); }
-    #page-overlay { position:fixed; inset:0; background:var(--b); z-index:9999; pointer-events:none; opacity:1; transition:opacity 0.28s; }
-    #cursor { position:fixed; width:9px; height:9px; background:var(--g); border-radius:50%; pointer-events:none; z-index:9998; transform:translate(-50%,-50%); box-shadow:0 0 8px var(--g),0 0 18px rgba(0,255,0,0.25); }
-    #cursor-ring { position:fixed; width:26px; height:26px; border:1px solid var(--g2); border-radius:50%; pointer-events:none; z-index:9997; transform:translate(-50%,-50%); opacity:0.5; transition:width .15s,height .15s,opacity .2s; }
-    .page-layout { min-height:100vh; display:flex; flex-direction:column; position:relative; z-index:2; }
-    .topbar { display:flex; justify-content:space-between; align-items:center; padding:10px 20px; flex-shrink:0; border-bottom:1px solid rgba(0,255,0,0.1); background:rgba(0,0,0,0.97); position:sticky; top:0; z-index:50; }
-    .lang-switch { display:flex; gap:7px; }
-    .lang-switch button { background:none; border:1px solid var(--g2); color:var(--g); padding:5px 10px; font-family:var(--font); font-size:12px; cursor:pointer; transition:var(--tr); min-height:32px; letter-spacing:1px; }
-    .lang-switch button:hover,.lang-switch button.active { background:var(--g); color:var(--b); border-color:var(--g); }
-    .brand { border:1px solid var(--g2); padding:5px 13px; font-weight:bold; font-size:13px; letter-spacing:1px; color:var(--g); cursor:none; }
-    .neon-box { border:4px solid var(--g); margin:0 10px 10px; padding:22px 26px; box-shadow:0 0 18px rgba(0,255,0,0.22); overflow-y:auto; flex:1 1 auto; display:flex; flex-direction:column; animation:fadeUp 0.32s ease both; }
-    @keyframes fadeUp { from{opacity:0;transform:translateY(9px)} to{opacity:1;transform:none} }
-    .nav-buttons { display:flex; flex-wrap:wrap; gap:7px; margin-bottom:20px; align-items:center; }
-    .nav-buttons a { border:1px solid var(--g2); padding:7px 12px; text-decoration:none; color:var(--g); font-size:13px; white-space:nowrap; cursor:none; transition:var(--tr); min-height:36px; display:inline-flex; align-items:center; }
-    .nav-buttons a:hover { background:var(--g); color:var(--b); border-color:var(--g); }
-    .nav-sep { flex:1 1 auto; }
-    .nav-vsrata { border-color:var(--g) !important; background:rgba(0,255,0,0.08) !important; box-shadow:0 0 10px rgba(0,255,0,0.3),inset 0 0 8px rgba(0,255,0,0.05); font-weight:bold; }
-    .nav-vsrata:hover { background:var(--g) !important; color:var(--b) !important; box-shadow:0 0 18px rgba(0,255,0,0.55) !important; }
-    .nav-special:hover { opacity:1; }
-    .output { white-space:pre-wrap; word-break:break-word; line-height:1.8; font-size:13px; flex:1; }
-    @keyframes blink { 50%{opacity:0} }
-    .quote { text-align:right; font-style:italic; margin-top:16px; font-size:12px; opacity:0.5; border-top:1px solid rgba(0,255,0,0.13); padding-top:9px; }
-    .footer { padding:8px 20px; display:flex; align-items:center; gap:10px; font-size:12px; flex-shrink:0; border-top:1px solid rgba(0,255,0,0.1); background:rgba(0,0,0,0.96); }
-    .footer a,.footer span { color:var(--g); text-decoration:none; opacity:0.6; transition:opacity .15s; cursor:none; }
-    .footer a:hover { opacity:1; }
-    @media (max-width:700px) { .neon-box{padding:13px;margin:0 6px 6px;} .topbar{padding:8px 12px;} .footer{padding:7px 12px;} .nav-buttons a{font-size:12px;padding:6px 9px;} .output{font-size:12px;} }
-  
-    
-
-
-    
-
-      /* ═══ TERMINAL BAR ═══ */
-    .term-bar:hover,.term-bar.focused {
-      border-color:rgba(0,255,0,0.85);
-      border-left-color:var(--g);
-      background:linear-gradient(90deg,rgba(0,255,0,0.07) 0%,rgba(0,255,0,0.025) 100%);
-      box-shadow:0 0 16px rgba(0,255,0,0.15),inset 0 0 30px rgba(0,255,0,0.04);
-    }
-    #term-disp {
-      flex:1;
-      font-size:13px;
-      min-height:18px;
-      word-break:break-all;
-      letter-spacing:0.3px;
-      color:var(--g);
-    }
-    #term-disp.reply {
-      opacity:0.85;
-      text-shadow:0 0 6px rgba(0,255,0,0.4);
-    }
-    /* hide the old inline typing caret */
-    .cursor-blink { display:none !important; }
-  
-/* Unified Your Legist navigation */
-.nav-buttons{display:flex!important;flex-wrap:wrap!important;gap:7px!important;margin-bottom:20px!important;align-items:center!important}
-.nav-buttons a{border:1px solid rgba(0,255,0,.5)!important;padding:7px 12px!important;text-decoration:none!important;color:#0f0!important;font-family:'Courier New',Courier,monospace!important;font-size:13px!important;line-height:1.6!important;white-space:nowrap!important;min-height:36px!important;display:inline-flex!important;align-items:center!important;background:transparent!important;transition:all .17s ease!important}
-.nav-buttons a:hover,.nav-buttons a.current,.nav-buttons a.active{background:#0f0!important;color:#000!important;border-color:#0f0!important}
-.nav-buttons .nav-vsrata{font-style:italic!important}
-@media(max-width:700px){.nav-buttons{gap:6px!important;margin-bottom:16px!important}.nav-buttons a{font-size:12px!important;padding:6px 9px!important;min-height:34px!important}}
-
-
-/* === YL UNIFIED HEADER v6 === */
-.topbar{height:88px!important;min-height:88px!important;display:flex!important;justify-content:space-between!important;align-items:center!important;padding:0 20px!important;margin:0!important;border:0!important;border-bottom:1px solid rgba(0,255,0,.18)!important;background:#000!important;position:relative!important;top:auto!important;z-index:50!important;}
-.lang-switch,.lang{display:flex!important;gap:8px!important;align-items:center!important;margin:0!important;}
-.lang-switch button,.lang button{width:58px!important;height:48px!important;min-height:48px!important;padding:0!important;margin:0!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;background:#000!important;border:1px solid rgba(0,255,0,.55)!important;color:#00ff00!important;font:700 14px/1 'Courier New',Courier,monospace!important;letter-spacing:1px!important;border-radius:0!important;box-shadow:none!important;}
-.lang-switch button.active,.lang button.active{background:#00ff00!important;color:#000!important;border-color:#00ff00!important;}
-.brand,.topbar .brand{height:48px!important;min-width:150px!important;padding:0 18px!important;margin:0!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;border:1px solid rgba(0,255,0,.55)!important;background:#000!important;color:#00ff00!important;text-decoration:none!important;font:700 14px/1 'Courier New',Courier,monospace!important;letter-spacing:1px!important;border-radius:0!important;box-shadow:none!important;}
-.neon-box,main.neon-box{margin:0 4px 8px!important;padding:30px 38px!important;border:4px solid #00ff00!important;border-top-width:4px!important;box-shadow:0 0 18px rgba(0,255,0,.12)!important;}
-.nav-buttons{display:flex!important;align-items:center!important;flex-wrap:wrap!important;gap:10px!important;margin:0 0 28px!important;padding:0!important;}
-.nav-buttons a{height:56px!important;min-height:56px!important;padding:0 18px!important;margin:0!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;border:1px solid rgba(0,255,0,.55)!important;background:#000!important;color:#00ff00!important;text-decoration:none!important;font:400 15px/1 'Courier New',Courier,monospace!important;white-space:nowrap!important;border-radius:0!important;box-shadow:none!important;font-style:normal!important;opacity:1!important;}
-.nav-buttons a.current,.nav-buttons a[aria-current="page"]{background:#00ff00!important;color:#000!important;border-color:#00ff00!important;}
-.nav-buttons a:hover{background:#00ff00!important;color:#000!important;border-color:#00ff00!important;}
-.nav-buttons .nav-vsrata,.nav-buttons .nav-special{font-weight:700!important;font-style:italic!important;}
-@media(max-width:700px){.topbar{height:72px!important;min-height:72px!important;padding:0 10px!important}.lang-switch button,.lang button{width:48px!important;height:42px!important;min-height:42px!important}.brand,.topbar .brand{height:42px!important;min-width:132px!important;padding:0 12px!important;font-size:12px!important}.neon-box,main.neon-box{margin:0 3px 6px!important;padding:20px 16px!important}.nav-buttons{gap:7px!important;margin-bottom:22px!important}.nav-buttons a{height:46px!important;min-height:46px!important;padding:0 12px!important;font-size:12px!important}}
-</style>
-<!-- Google Analytics -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-<script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-XXXXXXXXXX');
-  </script>
-<meta content="#000000" name="theme-color"/>
-<meta content="telephone=no" name="format-detection"/>
-<link href="https://yourlegist.com/privacy.html" hreflang="uk" rel="alternate"/>
-<link href="https://yourlegist.com/privacy.html" hreflang="x-default" rel="alternate"/>
-<meta content="Your Legist — юридичний захист для digital-бізнесу" property="og:image:alt"/>
+<meta content="Політика конфіденційності — Your Legist" name="title-ua">
+<meta content="Privacy Policy — Your Legist" name="title-en">
+<meta content="Політика конфіденційності сайту Your Legist. GDPR, збір і обробка персональних даних." name="desc-ua">
+<meta content="Privacy Policy of Your Legist website. GDPR compliance, data collection and processing." name="desc-en">
+<link rel="stylesheet" href="assets/privacy-1.css"><!-- Google Analytics -->
+<meta content="#000000" name="theme-color">
+<meta content="telephone=no" name="format-detection">
+<link href="https://yourlegist.com/privacy.html" hreflang="uk" rel="alternate">
+<link href="https://yourlegist.com/privacy.html" hreflang="x-default" rel="alternate">
+<meta content="Your Legist — юридичний захист для digital-бізнесу" property="og:image:alt">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Політика конфіденційності — Your Legist","description":"Політика конфіденційності Your Legist: обробка персональних даних, GDPR, права користувачів та правила роботи сайту.","url":"https://yourlegist.com/privacy.html","isPartOf":{"@type":"WebSite","name":"Your Legist","url":"https://yourlegist.com/"},"publisher":{"@type":"ProfessionalService","name":"Your Legist","url":"https://yourlegist.com/","areaServed":["UA","EU"],"knowsAbout":["Trademark law","Copyright law","Contracts","Intellectual property","GDPR","Digital business"]}}</script>
 
 
 
 
-<script id="yl-terminal-vibe-js-v8">
-document.addEventListener('DOMContentLoaded',function(){
-  var nav=document.querySelector('.nav-buttons');
-  if(nav && !document.querySelector('.yl-terminal-status')){
-    var s=document.createElement('div');s.className='yl-terminal-status';
-    s.innerHTML='<span class="live">SYSTEM ONLINE</span><span>SESSION: LEGAL_OS</span><span>CHANNEL: SECURE</span><span>yourlegist:~$</span><i class="cursor" aria-hidden="true"></i>';
-    nav.insertAdjacentElement('afterend',s);
-  }
-  document.querySelectorAll('.nav-vsrata,.nav-special').forEach(function(a){
-    if((a.textContent||'').trim().toLowerCase().includes('всрата')) a.innerHTML='Всрата&nbsp;юрня';
-    if((a.dataset.en||'').toLowerCase().includes('legal')) a.dataset.en='Legal Jurnya';
-  });
-});
-</script>
-
-<link href="yl-system.css" rel="stylesheet"/></head>
+<link href="yl-system.css" rel="stylesheet"><link rel="stylesheet" href="assets/privacy-attributes.css"><link rel="stylesheet" href="assets/responsive.css"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"><link rel="icon" href="favicon.png" type="image/png"><script src="assets/privacy.js" defer></script></head>
 <body>
 <div id="page-overlay"></div>
 <div id="cursor"></div>
@@ -154,37 +48,21 @@ document.addEventListener('DOMContentLoaded',function(){
 <div class="page-layout">
 <div class="topbar">
 <div class="lang-switch">
-<button data-l="ua" onclick="setLang('ua')">UA</button>
-<button data-l="en" onclick="setLang('en')">EN</button>
+<button data-l="ua" type="button">UA</button>
+<button data-l="en" type="button">EN</button>
 </div>
 <a class="brand" href="index.html">Your LEGIST</a>
 </div>
-<div class="neon-box">
-<div class="nav-buttons">
-<a class="nav-link" data-en="About" data-ua="Про нас" href="about.html" onclick="goTo(this.href);return false;">Про нас</a>
-<a class="nav-link" data-en="Services" data-ua="Послуги" href="services.html" onclick="goTo(this.href);return false;">Послуги</a>
-<a class="nav-link" data-en="Cases" data-ua="Кейси" href="cases.html" onclick="goTo(this.href);return false;">Кейси</a>
-<a class="nav-link" data-en="Contacts" data-ua="Контакти" href="contact.html" onclick="goTo(this.href);return false;">Контакти</a>
-<a class="nav-link nav-vsrata" data-en="Legal Jurnya" data-ua="Всрата юрня" href="vsrata_terminal.html" onclick="goTo(this.href);return false;">Всрата юрня</a>
-</div>
-<div class="output" id="output"></div><span class="cursor-blink" id="caret"></span>
-<div class="quote" id="quote">"Що не підписане — те не написане."</div>
-</div>
-<div class="footer">
-<span class="footer-text" data-en="Privacy Policy" data-ua="Конфіденційність">Конфіденційність</span>
-<span style="opacity:0.28">|</span>
-<span class="footer-text" data-en="Public Offer" data-ua="Публічна оферта">Публічна оферта</span>
-</div>
-</div>
-<script>
-  (function(){const c=document.getElementById('cursor'),r=document.getElementById('cursor-ring');let mx=0,my=0,rx=0,ry=0;document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;});(function a(){c.style.left=mx+'px';c.style.top=my+'px';rx+=(mx-rx)*0.15;ry+=(my-ry)*0.15;r.style.left=rx+'px';r.style.top=ry+'px';requestAnimationFrame(a);})();document.addEventListener('mouseover',e=>{if(e.target.matches('a,button')){r.style.width='40px';r.style.height='40px';r.style.opacity='0.85';}});document.addEventListener('mouseout',e=>{if(e.target.matches('a,button')){r.style.width='26px';r.style.height='26px';r.style.opacity='0.5';}});})();
-  const ov=document.getElementById('page-overlay');
-  requestAnimationFrame(()=>requestAnimationFrame(()=>{ov.style.opacity='0';}));
-  function goTo(url){ov.style.opacity='1';setTimeout(()=>location.href=url,255);}
-
-  const texts={
-    ua:`ПОЛІТИКА КОНФІДЕНЦІЙНОСТІ
-yourlegist.com | Оновлено: 27 травня 2025
+<main class="neon-box">
+<nav class="nav-buttons" aria-label="Навігація">
+<a class="nav-link" data-en="About" data-ua="Про нас" href="about.html" data-fade="">Про нас</a>
+<a class="nav-link" data-en="Services" data-ua="Послуги" href="services.html" data-fade="">Послуги</a>
+<a class="nav-link" data-en="Cases" data-ua="Кейси" href="cases.html" data-fade="">Кейси</a>
+<a class="nav-link" data-en="Contacts" data-ua="Контакти" href="contact.html" data-fade="">Контакти</a>
+<a class="nav-link nav-vsrata" data-en="Legal Jurnya" data-ua="Всрата юрня" href="vsrata_terminal.html" data-fade="">Всрата юрня</a>
+</nav>
+<div class="output terminal-content"><h1 id="output-heading" class="terminal-heading">ПОЛІТИКА КОНФІДЕНЦІЙНОСТІ</h1>
+<div class="output terminal-body" id="output">yourlegist.com | Оновлено: 27 травня 2025
 
 ═══════════════════════════════════════
 
@@ -192,7 +70,7 @@ yourlegist.com | Оновлено: 27 травня 2025
 
 1.1. Персональні дані — відомості про фізичну особу, яка ідентифікована або може бути ідентифікована.
 1.2. Суб'єкт персональних даних — фізична особа (користувач), дані якої обробляються.
-1.3. Контролер — ФОП Бондаренко Ксенія Геннадіївна, РНОКПП 3556812741.
+1.3. Контролер — ФОП Бондаренко Ксенія Геннадіївна, РНОКПП [не публікується].
 
 ═══════════════════════════════════════
 
@@ -263,130 +141,14 @@ yourlegist.com | Оновлено: 27 травня 2025
 9. КОНТАКТИ
 
 Email: info@yourlegist.com
-Або через контактну форму на Сайті.`,
-    en:`PRIVACY POLICY
-yourlegist.com | Last updated: May 27, 2025
-
-═══════════════════════════════════════
-
-1. DEFINITIONS
-
-1.1. Personal data — information about a person who is identified or can be identified.
-1.2. Data subject — a natural person (user) whose data is processed.
-1.3. Controller — Sole Proprietor Kseniia Bondarenko, Tax ID 3556812741.
-
-═══════════════════════════════════════
-
-2. GENERAL PROVISIONS
-
-2.1. This Policy applies to all personal data collected via the Website.
-2.2. We process data in strict compliance with GDPR and Ukrainian law.
-2.3. By using the Website and submitting data, you agree to this Policy.
-2.8. Cookies: The Website does not use cookies for personalization or advertising.
-2.9. The Website is not integrated with state systems and does not process payments.
-
-═══════════════════════════════════════
-
-3. PURPOSE OF DATA COLLECTION
-
-Via the contact form, we collect:
-  — name;
-  — contact details (Telegram or other platform);
-  — brief description of your request.
-
-Data is used solely to respond to your inquiry and provide legal services.
-
-═══════════════════════════════════════
-
-4. LEGAL GROUNDS
-
-  — Your consent (form submission).
-  — Necessity to provide services.
-  — Legal compliance obligations.
-
-═══════════════════════════════════════
-
-5. RETENTION PERIOD
-
-Data is retained no longer than required for its purpose or legal obligations. After that — deleted or anonymized.
-
-═══════════════════════════════════════
-
-6. YOUR RIGHTS
-
-  — know what data is stored;
-  — receive a copy of your data;
-  — request correction or deletion;
-  — withdraw consent;
-  — file a complaint with the Ukrainian Ombudsman.
-
-Response to requests within 30 days.
-
-═══════════════════════════════════════
-
-7. THIRD-PARTY TRANSFERS
-
-Data is never sold. Transfer is only possible:
-  — with your consent;
-  — via Formspree (technical form relay);
-  — as required by law.
-
-═══════════════════════════════════════
-
-8. SECURITY
-
-  — HTTPS encryption.
-  — Restricted data access.
-  — Regular monitoring and backups.
-
-═══════════════════════════════════════
-
-9. CONTACT
-
-Email: info@yourlegist.com
-Or via the contact form on the Website.`
-  };
-  const quotes={ua:'"Що не підписане — те не написане."',en:'"What\'s not signed — doesn\'t exist."'};
-  let lang=localStorage.getItem('yl_lang')||'ua';
-  let idx=0,timer=null;
-  const out=document.getElementById('output'),caret=document.getElementById('caret'),qel=document.getElementById('quote');
-  function applyLangUI(l){document.querySelectorAll('.lang-switch button').forEach(b=>b.classList.toggle('active',b.getAttribute('data-l')===l));document.querySelectorAll('.footer-text').forEach(el=>el.textContent=el.getAttribute('data-'+l));document.querySelectorAll('.nav-link').forEach(el=>el.textContent=el.getAttribute('data-'+l));}
-  function typeFrom(s){if(timer)clearTimeout(timer);const txt=texts[lang];idx=s;out.textContent=txt.slice(0,s);caret.style.display='';function tick(){if(idx<txt.length){out.textContent+=txt[idx++];timer=setTimeout(tick,6);}else caret.style.display='none';}tick();}
-  function setLang(l){const p=idx;lang=l;localStorage.setItem('yl_lang',l);applyLangUI(l);qel.textContent=quotes[l];typeFrom(Math.min(p,texts[l].length));}
-  applyLangUI(lang);qel.textContent=quotes[lang];typeFrom(0);
-
-
-</script>
-<script>
-    // Dynamic meta update on lang switch
-    (function(){
-      const _om=document.querySelector;
-      function updateMeta(l){
-        const tEl=document.querySelector('meta[name="title-'+l+'"]');
-        const dEl=document.querySelector('meta[name="desc-'+l+'"]');
-        if(!tEl||!dEl)return;
-        document.title=tEl.content;
-        const desc=document.querySelector('meta[name="description"]');
-        if(desc)desc.setAttribute('content',dEl.content);
-        const ogT=document.querySelector('meta[property="og:title"]');
-        if(ogT)ogT.setAttribute('content',tEl.content);
-        const ogD=document.querySelector('meta[property="og:description"]');
-        if(ogD)ogD.setAttribute('content',dEl.content);
-        const twT=document.querySelector('meta[name="twitter:title"]');
-        if(twT)twT.setAttribute('content',tEl.content);
-        const twD=document.querySelector('meta[name="twitter:description"]');
-        if(twD)twD.setAttribute('content',dEl.content);
-      }
-      // Patch setLang globally
-      const _origSetLang=window.setLang;
-      window.setLang=function(l){
-        if(_origSetLang)_origSetLang(l);
-        updateMeta(l);
-      };
-      // Apply on load
-      const storedLang=localStorage.getItem('yl_lang')||'ua';
-      updateMeta(storedLang);
-    })();
-  </script>
+Або через контактну форму на Сайті.</div></div><span class="cursor-blink" id="caret"></span>
+<div class="quote" id="quote">"Що не підписане — те не написане."</div>
+</main>
+<div class="footer">
+<span class="footer-text" data-en="Privacy Policy" data-ua="Конфіденційність">Конфіденційність</span>
+<span class="yl-style-0">|</span>
+<span class="footer-text" data-en="Public Offer" data-ua="Публічна оферта">Публічна оферта</span>
+</div>
+</div>
 </body>
 </html>

@@ -1,0 +1,39 @@
+/* Original Your Legist welcome terminal. Scoped to this page. */
+:root{color-scheme:dark;--g:#00ff00;--b:#000;--font:"Courier New",Courier,monospace}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--b);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{background:var(--b);color:var(--g);font-family:var(--font);line-height:1.5;overflow-wrap:anywhere}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(to bottom,transparent 0,transparent 3px,rgba(0,255,0,.011) 3px,rgba(0,255,0,.011) 4px)}
+.page{display:grid;place-items:center;min-width:0;min-height:100vh;min-height:100svh;min-height:100dvh;padding:24px;position:relative;z-index:2;
+/* Equal spacing on opposite edges keeps the frame centered, including a notch. */
+padding-block:max(24px,env(safe-area-inset-top,0px),env(safe-area-inset-bottom,0px));padding-inline:max(24px,env(safe-area-inset-left,0px),env(safe-area-inset-right,0px))}
+.term-box{border:4px solid var(--g);padding:26px 32px 22px;box-shadow:0 0 24px rgba(0,255,0,.2),inset 0 0 50px rgba(0,255,0,.015);max-width:480px;width:100%;min-width:0;text-align:center;background:rgba(0,255,0,.012);animation:up .35s ease both;transition:max-width .3s ease}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+#greeting-text{font-size:1.25rem;font-weight:bold;letter-spacing:2px;line-height:1.3;margin-bottom:20px;min-height:26px;display:grid;grid-template-columns:minmax(0,1fr)}
+.greeting-static,.greeting-animated{grid-area:1/1;min-width:0}
+.greeting-animated{display:none;pointer-events:none}
+.is-typing .greeting-static{color:transparent}
+.is-typing .greeting-animated{display:block}
+.greeting-static::after,.greeting-animated::after{content:"";display:inline-block;width:2px;height:1em;background:var(--g);vertical-align:text-bottom;margin-left:1px;animation:blink .85s step-end infinite}
+.is-typing .greeting-static::after{visibility:hidden}
+@keyframes blink{50%{opacity:0}}
+#question{transition:opacity .35s ease}
+#question p{font-size:1rem;margin-bottom:18px;line-height:1.6;opacity:.88}
+.btn-row{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.index-btn{display:inline-flex;align-items:center;justify-content:center;background:var(--b);border:1px solid var(--g);color:var(--g);padding:10px 30px;font: .875rem/1.4 var(--font);cursor:pointer;transition:background .17s,color .17s,box-shadow .17s;min-height:44px;min-width:44px;letter-spacing:1px;text-decoration:none;touch-action:manipulation;border-radius:0}
+@media(hover:hover){.index-btn:hover{background:var(--g);color:var(--b);box-shadow:0 0 10px rgba(0,255,0,.3)}}
+.index-btn:active{background:var(--g);color:var(--b)}
+.index-btn:focus-visible{outline:2px solid var(--g);outline-offset:4px}
+#response{display:none;line-height:1.8;font-size:.875rem;text-align:center;opacity:0;transition:opacity .4s}
+.woops{font-size:1.0625rem;font-weight:bold;margin-bottom:14px;letter-spacing:2px;display:block;text-align:center}
+#no-line1{opacity:.82;margin-bottom:12px}
+#no-line2{font-size:.8125rem;opacity:.8;border-top:1px solid rgba(0,255,0,.15);padding-top:10px;margin-top:2px}
+.term-box.show-response #greeting-text{display:none}
+.term-box.show-response{max-width:420px;padding:32px 28px}
+#page-overlay{position:fixed;inset:0;background:var(--b);z-index:9999;pointer-events:none;opacity:0;transition:opacity .28s}
+#btn-no{display:none}
+.js #btn-no{display:inline-flex}
+::selection{background:var(--g);color:var(--b)}
+@media(max-width:520px){.page{padding:16px;padding-block:max(16px,env(safe-area-inset-top,0px),env(safe-area-inset-bottom,0px));padding-inline:max(16px,env(safe-area-inset-left,0px),env(safe-area-inset-right,0px))}
+.term-box{border-width:2px;padding:20px 14px 18px}.term-box.show-response{padding:24px 14px}#greeting-text{font-size:1.0625rem;letter-spacing:1px;margin-bottom:18px}#question p{font-size:1rem}.index-btn{padding:10px 20px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

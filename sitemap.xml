@@ -1,12 +1,33 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://yourlegist.com/</loc></url>
-  <url><loc>https://yourlegist.com/about.html</loc></url>
-  <url><loc>https://yourlegist.com/services.html</loc></url>
-  <url><loc>https://yourlegist.com/boutique-legal.html</loc></url>
-  <url><loc>https://yourlegist.com/legal-services.html</loc></url>
-  <url><loc>https://yourlegist.com/legal-emergency.html</loc></url>
-  <url><loc>https://yourlegist.com/cases.html</loc></url>
-  <url><loc>https://yourlegist.com/contact.html</loc></url>
-  <url><loc>https://yourlegist.com/privacy.html</loc></url>
+  <url>
+    <loc>https://yourlegist.com/about.html</loc>
+  </url>
+  <url>
+    <loc>https://yourlegist.com/boutique-legal.html</loc>
+  </url>
+  <url>
+    <loc>https://yourlegist.com/cases.html</loc>
+  </url>
+  <url>
+    <loc>https://yourlegist.com/contact.html</loc>
+  </url>
+  <url>
+    <loc>https://yourlegist.com/</loc>
+  </url>
+  <url>
+    <loc>https://yourlegist.com/legal-emergency.html</loc>
+  </url>
+  <url>
+    <loc>https://yourlegist.com/legal-services.html</loc>
+  </url>
+  <url>
+    <loc>https://yourlegist.com/privacy.html</loc>
+  </url>
+  <url>
+    <loc>https://yourlegist.com/services.html</loc>
+  </url>
+  <url>
+    <loc>https://yourlegist.com/vsrata_terminal.html</loc>
+  </url>
 </urlset>

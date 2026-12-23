@@ -1,0 +1,49 @@
+
+/* Correct narrow screens without rewriting the established visual language. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{min-width:0;overflow-wrap:anywhere}
+.page-layout{min-height:100vh;min-height:100svh;min-height:100dvh}
+.neon-box,.shell,.page-layout,.page,.svc,.case-card,.file,.route,.system-card,.emergency-card,.panel{min-width:0}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #00ff00!important;outline-offset:3px}
+[hidden]{display:none!important}
+input,textarea,select{max-width:100%;font-size:16px}
+button,summary,a,input,textarea{touch-action:manipulation}
+.lang button,.lang-switch button,.nav-buttons a{min-height:44px!important}
+.nav-buttons{scrollbar-width:thin!important;scrollbar-color:#286c28 #000}
+.nav-buttons::-webkit-scrollbar{display:block!important;height:3px}
+.nav-buttons::-webkit-scrollbar-thumb{background:#286c28}
+.output h1,.terminal-heading{font:inherit;letter-spacing:inherit;margin:0;padding:0}
+.preview-notice{font-size:13px;line-height:1.5;margin-top:12px;color:#00ff00}
+.honeypot{position:absolute!important;left:-10000px!important;width:1px;height:1px;overflow:hidden}
+#page-overlay{pointer-events:none!important}
+@media(max-width:760px){
+ .topbar{padding-inline:max(12px,env(safe-area-inset-left,0px),env(safe-area-inset-right,0px))!important;gap:8px;min-width:0}
+ .neon-box,main.neon-box,.shell,main.shell{margin-inline:max(8px,env(safe-area-inset-left,0px),env(safe-area-inset-right,0px))!important;padding-inline:14px!important}
+ .lang-switch button,.lang button{min-height:44px!important;min-width:44px!important}
+ .nav-buttons a{min-height:44px!important;flex:0 0 auto!important}
+ .nav-buttons{max-width:100%;overflow-x:auto!important;overscroll-behavior-inline:contain}
+ .svc-grid,.system-grid,.svc.wide,.route-console{min-width:0;max-width:100%}
+ .svc.wide{grid-column:auto!important}
+ .hero h1,.screen-head h1,body.yl-vsrata .hero h1{white-space:normal!important;overflow-wrap:anywhere!important;word-break:normal!important;font-size:clamp(25px,8.4vw,48px)!important}
+ .case-head,.file-head{min-width:0;max-width:100%;column-gap:8px!important}
+ .case-title,.file-title{min-width:0;overflow-wrap:anywhere;margin-right:0!important}
+ .file-cat,.case-meta{padding-left:0!important}
+ .case-head{grid-template-columns:minmax(45px,65px) minmax(0,1fr) auto!important}
+ .file-head{grid-template-columns:minmax(46px,60px) minmax(0,1fr) auto!important}
+ .file-head .file-cat{grid-column:2;grid-row:2}
+ .file-head .plus{grid-column:3;grid-row:1}
+ .viz{max-width:100%;overflow-x:auto}
+ .output{font-size:14px!important;line-height:1.7!important}
+ .route,.service-row,.case-head,.file-head{min-height:44px}
+ .footer{overflow-wrap:anywhere}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(hover:none),(pointer:coarse){#cursor,#cursor-ring{display:none!important}}
+
+.terminal-content{display:block;min-width:0}
+.terminal-content .terminal-heading{white-space:pre-wrap;line-height:inherit;font-weight:inherit}
+.terminal-content .terminal-body{font:inherit;line-height:inherit}
+
+.yl-terminal-status{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 18px;font-size:11px;line-height:1.5;color:#64b864}
+.yl-terminal-status .live{color:#00ff00}
